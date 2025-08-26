@@ -1,0 +1,58 @@
+
+# Arquivos/Pastas Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambiente virtual (caso use)
+.venv/
+env/
+venv/
+ENV/
+.venv*/
+.env*/
+
+# Cache e compilados
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Logs e temporários
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Configs locais
+.env
+.env.local
+
+
+# IDEs e editores
+# VS Code
+.vscode/
+.history/
+
+# PyCharm / JetBrains
+.idea/
+
+# Outros editores
+*.swp
+*.swo
+
+# SO específicos
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
